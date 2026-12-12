@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ORDA — Новогодняя ночь 2026 (A5)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #0a1f1b; }
+  :root {
+    --gold: #d9b56a;
+    --gold-light: #f6e2a8;
+    --gold-dark: #a47a32;
+    --ink: #071815;
+  }
+  .page {
+    width: 148mm; height: 210mm;
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(120% 70% at 50% 0%, #17493f 0%, #0d2e28 45%, #071815 100%);
+    color: #efe6d2;
+    font-family: 'Montserrat', sans-serif;
+  }
+  /* Ornamental pattern */
+  .pattern { position: absolute; inset: 0; opacity: .09; }
+  /* Soft glow */
+  .glow { position: absolute; left: 50%; top: 34mm; width: 120mm; height: 120mm;
+    transform: translateX(-50%); border-radius: 50%;
+    background: radial-gradient(circle, rgba(246,226,168,.18) 0%, rgba(246,226,168,0) 65%); }
+  /* Frame */
+  .frame { position: absolute; inset: 7mm; border: .35mm solid rgba(217,181,106,.75); }
+  .frame::after { content: ""; position: absolute; inset: 1.4mm; border: .15mm solid rgba(217,181,106,.4); }
+  .corner { position: absolute; width: 14mm; height: 14mm; }
+  .corner.tl { top: 4.2mm; left: 4.2mm; }
+  .corner.tr { top: 4.2mm; right: 4.2mm; transform: scaleX(-1); }
+  .corner.bl { bottom: 4.2mm; left: 4.2mm; transform: scaleY(-1); }
+  .corner.br { bottom: 4.2mm; right: 4.2mm; transform: scale(-1,-1); }
+
+  .content { position: absolute; inset: 7mm; padding: 9mm 9mm 7mm;
+    display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+  .gold-text {
+    background: linear-gradient(180deg, var(--gold-light) 0%, var(--gold) 45%, var(--gold-dark) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .logo { font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 36pt; letter-spacing: 10pt; padding-left: 10pt; line-height: 1; }
+  .logo-sub { font-size: 5.6pt; letter-spacing: 3.2pt; padding-left: 3.2pt; text-transform: uppercase;
+    color: var(--gold); margin-top: 1.6mm; font-weight: 500; }
+
+  .divider { display: flex; align-items: center; gap: 2.5mm; margin: 6mm 0 6mm; width: 70mm; }
+  .divider .line { flex: 1; height: .25mm;
+    background: linear-gradient(90deg, transparent, var(--gold)); }
+  .divider .line.r { background: linear-gradient(270deg, transparent, var(--gold)); }
+
+  .eyebrow { font-size: 6.6pt; letter-spacing: 3pt; padding-left: 3pt; text-transform: uppercase;
+    color: #cfc3a6; font-weight: 400; }
+  .title { font-family: 'Cormorant Garamond', serif; font-weight: 700; line-height: .92;
+    font-size: 40pt; margin-top: 3mm; letter-spacing: .5pt; }
+  .title small { display: block; font-size: 20pt; font-weight: 600; letter-spacing: 4pt;
+    padding-left: 4pt; text-transform: uppercase; margin-top: 1.5mm; }
+
+  .lead { font-size: 8.6pt; line-height: 1.6; color: #e6dcc4; font-weight: 300;
+    margin-top: 6mm; max-width: 104mm; }
+
+  .date { margin-top: 7mm; display: flex; align-items: stretch;
+    border: .3mm solid var(--gold); border-radius: 1mm; overflow: hidden; }
+  .date .day { background: linear-gradient(160deg, var(--gold-light), var(--gold) 55%, var(--gold-dark));
+    color: var(--ink); padding: 2.5mm 5mm; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .date .day b { font-family: 'Montserrat', sans-serif; font-size: 26pt; line-height: 1; font-weight: 600; margin-bottom: 1mm; }
+  .date .day span { font-size: 6pt; letter-spacing: 2pt; padding-left: 2pt; font-weight: 600; text-transform: uppercase; }
+  .date .info { padding: 2mm 5mm; display: flex; flex-direction: column; justify-content: center;
+    text-align: left; background: rgba(7,24,21,.45); }
+  .date .info .m { font-size: 9.5pt; letter-spacing: 2.2pt; text-transform: uppercase; font-weight: 600; color: var(--gold-light); }
+  .date .info .t { font-size: 7pt; letter-spacing: 1.2pt; text-transform: uppercase; margin-top: 1mm; color: #e6dcc4; }
+  .date .info .t b { color: var(--gold-light); font-weight: 600; font-size: 9pt; letter-spacing: 1pt; }
+
+  .program { margin-top: 6.5mm; width: 100%; }
+  .program h3 { font-family: 'Marck Script', cursive; font-weight: 400; font-size: 22pt; line-height: 1; }
+  .program ul { list-style: none; margin: 3mm auto 0; display: grid;
+    grid-template-columns: 1fr; gap: 2mm; width: auto; text-align: center; }
+  .program li { justify-content: center; font-size: 8.8pt; line-height: 1.35; display: flex; align-items: center; gap: 2mm;
+    color: #efe6d2; }
+  .program li.wide { grid-column: 1 / -1; justify-content: center; }
+  .program li svg { flex: none; width: 2.6mm; height: 2.6mm; }
+
+  .dress { margin-top: 5mm; margin-bottom: 4mm; font-size: 6.6pt; letter-spacing: 2pt; padding-left: 2pt; text-transform: uppercase; color: #cfc3a6; }
+  .dress b { color: var(--gold-light); font-weight: 600; }
+
+  .footer { margin-top: auto; width: 100%; display: flex; align-items: flex-end; justify-content: space-between;
+    border-top: .2mm solid rgba(217,181,106,.45); padding-top: 3.5mm; text-align: left; }
+  .contacts { font-size: 6.6pt; line-height: 1.6; color: #e6dcc4; }
+  .contacts .row { display: flex; align-items: center; gap: 1.8mm; }
+  .contacts svg { width: 2.8mm; height: 2.8mm; flex: none; }
+  .contacts .phone { font-size: 9pt; font-weight: 600; color: var(--gold-light); letter-spacing: .6pt; }
+  .table { border: .3mm solid var(--gold); border-radius: 1mm; width: 26mm; height: 14mm;
+    display: flex; flex-direction: column; justify-content: space-between; padding: 1.6mm 2.2mm 2mm;
+    background: rgba(7,24,21,.45); }
+  .table span { font-size: 6pt; letter-spacing: 1.6pt; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .table i { display: block; border-bottom: .2mm solid rgba(217,181,106,.7); height: 0; }
+
+  /* Ornaments */
+  .baubles { position: absolute; top: 0; right: 15mm; width: 30mm; height: 40mm; }
+  .baubles.l { left: 15mm; right: auto; transform: scaleX(-1); }
+  .stars span { position: absolute; width: 1mm; height: 1mm; border-radius: 50%;
+    background: var(--gold-light); box-shadow: 0 0 2mm 0.6mm rgba(246,226,168,.55); }
+</style>
+</head>
+<body>
+<div class="page">
+  <!-- Uzbek-style eight-point star (girih) pattern -->
+  <svg class="pattern" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="girih" width="44" height="44" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#f6e2a8" stroke-width="0.8">
+          <rect x="12" y="12" width="20" height="20"/>
+          <rect x="12" y="12" width="20" height="20" transform="rotate(45 22 22)"/>
+          <circle cx="22" cy="22" r="4"/>
+          <path d="M0 0 L7.9 7.9 M44 0 L36.1 7.9 M0 44 L7.9 36.1 M44 44 L36.1 36.1"/>
+          <path d="M22 0 V7.9 M22 44 V36.1 M0 22 H7.9 M44 22 H36.1"/>
+        </g>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#girih)"/>
+  </svg>
+  <div class="glow"></div>
+
+  <!-- hanging baubles -->
+  <svg class="baubles" viewBox="0 0 30 40" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="b1" cx="35%" cy="35%" r="70%">
+        <stop offset="0" stop-color="#fff3c9"/><stop offset=".45" stop-color="#d9b56a"/><stop offset="1" stop-color="#6e4f1c"/>
+      </radialGradient>
+    </defs>
+    <line x1="8" y1="0" x2="8" y2="22" stroke="#d9b56a" stroke-width=".25"/>
+    <rect x="6.8" y="21.4" width="2.4" height="1.6" rx=".3" fill="#a47a32"/>
+    <circle cx="8" cy="27.5" r="4.8" fill="url(#b1)"/>
+    <line x1="20" y1="0" x2="20" y2="11" stroke="#d9b56a" stroke-width=".25"/>
+    <rect x="19.1" y="10.6" width="1.8" height="1.2" rx=".2" fill="#a47a32"/>
+    <circle cx="20" cy="14.8" r="3.2" fill="url(#b1)"/>
+  </svg>
+  <svg class="baubles l" viewBox="0 0 30 40" xmlns="http://www.w3.org/2000/svg">
+    <line x1="12" y1="0" x2="12" y2="15" stroke="#d9b56a" stroke-width=".25"/>
+    <rect x="11" y="14.5" width="2" height="1.4" rx=".2" fill="#a47a32"/>
+    <circle cx="12" cy="19.6" r="3.8" fill="url(#b1)"/>
+  </svg>
+
+  <div class="stars">
+    <span style="top:58mm;left:16mm"></span>
+    <span style="top:72mm;right:14mm;width:.7mm;height:.7mm"></span>
+    <span style="top:118mm;left:12mm;width:.7mm;height:.7mm"></span>
+    <span style="top:136mm;right:17mm"></span>
+    <span style="top:44mm;right:30mm;width:.6mm;height:.6mm"></span>
+  </div>
+
+  <div class="frame"></div>
+  <svg class="corner tl" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#d9b56a" stroke-width="1.2">
+      <path d="M2 38 V2 H38"/>
+      <path d="M8 30 V8 H30" stroke-width=".7"/>
+      <rect x="5" y="5" width="8" height="8" transform="rotate(45 9 9)" fill="#d9b56a"/>
+    </g>
+  </svg>
+  <svg class="corner tr" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#d9b56a" stroke-width="1.2">
+      <path d="M2 38 V2 H38"/><path d="M8 30 V8 H30" stroke-width=".7"/>
+      <rect x="5" y="5" width="8" height="8" transform="rotate(45 9 9)" fill="#d9b56a"/>
+    </g>
+  </svg>
+  <svg class="corner bl" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#d9b56a" stroke-width="1.2">
+      <path d="M2 38 V2 H38"/><path d="M8 30 V8 H30" stroke-width=".7"/>
+      <rect x="5" y="5" width="8" height="8" transform="rotate(45 9 9)" fill="#d9b56a"/>
+    </g>
+  </svg>
+  <svg class="corner br" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#d9b56a" stroke-width="1.2">
+      <path d="M2 38 V2 H38"/><path d="M8 30 V8 H30" stroke-width=".7"/>
+      <rect x="5" y="5" width="8" height="8" transform="rotate(45 9 9)" fill="#d9b56a"/>
+    </g>
+  </svg>
+
+  <div class="content">
+    <div class="logo gold-text">ORDA</div>
+    <div class="logo-sub">ресторан · Наманган</div>
+
+    <div class="divider">
+      <span class="line"></span>
+      <svg width="12" height="12" viewBox="0 0 24 24"><g fill="#d9b56a">
+        <rect x="6" y="6" width="12" height="12"/><rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)"/></g>
+        <circle cx="12" cy="12" r="2.6" fill="#0d2e28"/></svg>
+      <span class="line r"></span>
+    </div>
+
+    <div class="eyebrow">Приглашение на праздник</div>
+    <h1 class="title gold-text">Новогодняя ночь<small>в ресторане ORDA</small></h1>
+
+    <p class="lead">Приглашаем вас встретить самый волшебный праздник года вместе с нами!
+      Вас ждёт незабываемая ночь, полная чудес, вкусов и веселья.</p>
+
+    <div class="date">
+      <div class="day"><b>31</b><span>декабря</span></div>
+      <div class="info">
+        <div class="m">2026 год</div>
+        <div class="t">Начало в <b>21:00</b></div>
+      </div>
+    </div>
+
+    <div class="program">
+      <h3 class="gold-text">В программе вечера</h3>
+      <ul>
+        <li><svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#d9b56a"/></svg>Зажигательное шоу и ведущий</li>
+        <li><svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#d9b56a"/></svg>Живая музыка &amp; DJ</li>
+        <li><svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#d9b56a"/></svg>Увлекательные конкурсы и подарки</li>
+        <li><svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#d9b56a"/></svg>Праздничный Welcome Drink</li>
+        <li class="wide"><svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#d9b56a"/></svg>Грандиозный фейерверк</li>
+      </ul>
+    </div>
+
+    <div class="dress">Дресс-код: <b>праздничный</b></div>
+
+    <div class="footer">
+      <div class="contacts">
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path fill="#d9b56a" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <span>г. Наманган, Парк Афсоналар водийси,<br>ресторан ORDA</span>
+        </div>
+        <div class="row" style="margin-top:1mm">
+          <svg viewBox="0 0 24 24"><path fill="#d9b56a" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span class="phone">+998 90 403 09 90</span>
+        </div>
+      </div>
+      <div class="table"><span>Стол №</span><i></i></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
