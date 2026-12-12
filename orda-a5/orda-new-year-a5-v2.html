@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ORDA — Новогодняя ночь 2026 (A5, v2)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --gold:#c9a24e; --gold-l:#f3dc9a; --gold-d:#8f6a24; --teal:#1f6b5c; --ink:#2b3a33; }
+  body { background:#ddd; }
+  .page { width:148mm; height:210mm; position:relative; overflow:hidden;
+    background: radial-gradient(90% 60% at 50% 38%, #fffaf0 0%, #f8efdc 55%, #efe1c3 100%);
+    font-family:'Montserrat',sans-serif; color:var(--ink); }
+  svg.layer { position:absolute; inset:0; width:100%; height:100%; }
+  .gold-text { background:linear-gradient(180deg,#e9cd84 0%,#b88d36 50%,#7d5a1c 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent; }
+
+  .content { position:absolute; inset:0; padding:15mm 16mm 13mm; display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .logo { width:58mm; height:auto; display:block; filter: drop-shadow(0 .5mm .5mm rgba(90,60,10,.25)); }
+  .tagline { font-size:5.6pt; letter-spacing:3.2pt; padding-left:3.2pt; text-transform:uppercase; color:var(--gold-d); margin-top:1.6mm; font-weight:600; }
+
+  .title { font-family:'Cormorant Garamond',serif; font-weight:700; line-height:.95; margin-top:7mm; }
+  .title .q { font-size:32pt; letter-spacing:.3pt; }
+  .title .s { display:block; font-size:19pt; letter-spacing:3.5pt; padding-left:3.5pt; text-transform:uppercase; margin-top:1.8mm; font-weight:600; }
+
+  .lead { font-size:8.6pt; line-height:1.6; margin-top:5mm; max-width:92mm; color:#3a463f; }
+
+  .date { position:relative; margin-top:7mm; padding:3.5mm 8mm; }
+  .date svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+  .date .d { font-family:'Cormorant Garamond',serif; font-weight:700; font-size:21pt; line-height:1; letter-spacing:1pt; color:#5a3f12; font-variant-numeric: lining-nums; }
+  .date .t { font-size:8.2pt; letter-spacing:2.4pt; padding-left:2.4pt; text-transform:uppercase; font-weight:600; margin-top:1.4mm; color:var(--teal); }
+
+  .prog-h { font-family:'Marck Script',cursive; font-size:23pt; margin-top:8mm; line-height:1; }
+  .prog { list-style:none; margin-top:3.5mm; display:flex; flex-direction:column; gap:2.4mm; }
+  .prog li { font-size:9.2pt; display:flex; align-items:center; justify-content:center; gap:2mm; }
+  .prog li svg { width:2.4mm; height:2.4mm; flex:none; }
+  .dress { margin-top:8mm; font-size:6.6pt; letter-spacing:2pt; padding-left:2pt; text-transform:uppercase; color:#6b6050; }
+  .dress b { color:var(--teal); }
+
+  .footer { margin-top:auto; width:100%; padding:0 13mm 1mm 15mm; display:flex; align-items:flex-end; justify-content:space-between; text-align:left; gap:4mm; }
+  .contacts { font-size:6.8pt; line-height:1.55; }
+  .contacts .row { display:flex; gap:1.6mm; align-items:center; }
+  .contacts svg { width:2.8mm; height:2.8mm; flex:none; }
+  .phone { font-weight:700; font-size:9.4pt; color:var(--teal); letter-spacing:.4pt; }
+  .table { width:25mm; height:14mm; border:.35mm solid var(--gold); border-radius:1.2mm; background:rgba(255,255,255,.75);
+    padding:1.6mm 2.2mm 2.2mm; display:flex; flex-direction:column; justify-content:space-between; position:relative; }
+  .table::before { content:""; position:absolute; inset:.8mm; border:.15mm solid rgba(201,162,78,.6); border-radius:.8mm; }
+  .table span { font-size:6.4pt; letter-spacing:1.4pt; text-transform:uppercase; font-weight:600; color:var(--gold-d); }
+  .table i { border-bottom:.2mm solid var(--gold-d); }
+</style>
+</head>
+<body>
+<div class="page" id="page">
+  <!-- background ornaments are generated into this layer -->
+  <svg class="layer" id="bg" viewBox="0 0 1480 2100" preserveAspectRatio="none"></svg>
+
+  <div class="content">
+    <!-- ORDA logo (vector redraw of the original lettering, incl. the signature "A") -->
+    <svg class="logo" viewBox="0 0 520 120" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f6e3a6"/><stop offset=".45" stop-color="#c9a24e"/>
+          <stop offset=".55" stop-color="#b38a3a"/><stop offset="1" stop-color="#e7c97c"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#lg)" stroke-width="15" stroke-linejoin="miter">
+        <!-- O -->
+        <circle cx="62" cy="60" r="49"/>
+        <!-- R -->
+        <path d="M148 113 V12 H190 a27 27 0 0 1 0 54 H160 M186 66 L222 113"/>
+        <!-- D -->
+        <path d="M262 12 V113 M262 12 H296 a50 50 0 0 1 0 101 H262"/>
+        <!-- A : open crossbar attached to the right leg -->
+        <path d="M384 113 L432 9 L480 113 M424 82 H466"/>
+      </g>
+    </svg>
+    <div class="tagline">ресторан · Наманган</div>
+
+    <h1 class="title">
+      <span class="q gold-text">«Новогодняя ночь»</span>
+      <span class="s gold-text">в ресторане ORDA</span>
+    </h1>
+
+    <p class="lead">Приглашаем вас встретить самый волшебный праздник года вместе с нами!
+      Вас ждёт незабываемая ночь, полная чудес, вкусов и веселья.</p>
+
+    <div class="date">
+      <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+        <g fill="none" stroke="#c9a24e" vector-effect="non-scaling-stroke">
+          <path d="M4 0 H96 L100 4 V36 L96 40 H4 L0 36 V4 Z" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+          <path d="M5.5 2 H94.5 L98 5.5 V34.5 L94.5 38 H5.5 L2 34.5 V5.5 Z" stroke-width=".6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <rect x="0" y="0" width="100" height="40" fill="rgba(255,255,255,.55)" style="mix-blend-mode:normal" opacity=".0"/>
+      </svg>
+      <div class="d">31 ДЕКАБРЯ 2026 ГОДА</div>
+      <div class="t">Начало в 21:00</div>
+    </div>
+
+    <div class="prog-h gold-text">В программе вечера:</div>
+    <ul class="prog" id="prog">
+      <li>Зажигательное шоу и ведущий</li>
+      <li>Живая музыка &amp; DJ</li>
+      <li>Увлекательные конкурсы и подарки</li>
+      <li>Праздничный Welcome Drink</li>
+      <li>Грандиозный фейерверк</li>
+    </ul>
+    <div class="dress">Дресс-код: <b>праздничный</b></div>
+
+    <div class="footer">
+      <div class="contacts">
+        <div class="row"><svg viewBox="0 0 24 24"><path fill="#1f6b5c" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <span style="white-space:nowrap">г. Наманган, Парк Афсоналар водийси,<br>ресторан ORDA</span></div>
+        <div class="row" style="margin-top:.8mm"><svg viewBox="0 0 24 24"><path fill="#1f6b5c" d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <span class="phone">+998 90 403 09 90</span></div>
+      </div>
+      <div class="table"><span>Стол №</span><i></i></div>
+    </div>
+  </div>
+
+  <!-- foreground layer (branches & baubles over the frame) -->
+  <svg class="layer" id="fg" viewBox="0 0 1480 2100" preserveAspectRatio="none" style="pointer-events:none"></svg>
+</div>
+
+<script>
+// deterministic random
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const NS = 'http://www.w3.org/2000/svg';
+const bg = document.getElementById('bg'), fg = document.getElementById('fg');
+
+const defs = `
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f3dc9a"/><stop offset=".5" stop-color="#c9a24e"/><stop offset="1" stop-color="#8f6a24"/>
+  </linearGradient>
+  <radialGradient id="ball" cx="35%" cy="32%" r="75%">
+    <stop offset="0" stop-color="#fff6d6"/><stop offset=".35" stop-color="#e2c070"/><stop offset=".8" stop-color="#9c7428"/><stop offset="1" stop-color="#6b4d17"/>
+  </radialGradient>
+  <radialGradient id="ballT" cx="35%" cy="32%" r="75%">
+    <stop offset="0" stop-color="#9fd6c5"/><stop offset=".4" stop-color="#2b8270"/><stop offset="1" stop-color="#0e3d33"/>
+  </radialGradient>
+  <radialGradient id="spark"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#f6e3a6"/><stop offset="1" stop-color="#f6e3a6" stop-opacity="0"/></radialGradient>
+  <pattern id="girih" width="80" height="80" patternUnits="userSpaceOnUse">
+    <g fill="none" stroke="#c9a24e" stroke-width="1.2">
+      <rect x="22" y="22" width="36" height="36"/><rect x="22" y="22" width="36" height="36" transform="rotate(45 40 40)"/>
+      <circle cx="40" cy="40" r="7"/>
+      <path d="M0 0 L14 14 M80 0 L66 14 M0 80 L14 66 M80 80 L66 66 M40 0 V14 M40 80 V66 M0 40 H14 M80 40 H66"/>
+    </g>
+  </pattern>
+</defs>`;
+bg.innerHTML = defs;
+
+// ---------- Uzbek-style medallion (islimi + girih) ----------
+function petal(r0, L, w) {
+  return `M0 ${-r0} C ${w} ${-r0-L*0.25}, ${w*0.9} ${-r0-L*0.75}, 0 ${-r0-L} C ${-w*0.9} ${-r0-L*0.75}, ${-w} ${-r0-L*0.25}, 0 ${-r0} Z`;
+}
+function curl(r0, s) { // islimi spiral leaf
+  return `M0 ${-r0} c ${s*0.5} ${-s*0.2}, ${s*0.9} ${-s*0.7}, ${s*0.6} ${-s*1.1} c ${-s*0.2} ${-s*0.3}, ${-s*0.55} ${-s*0.15}, ${-s*0.45} ${s*0.15}`;
+}
+function medallion(cx, cy, R, opts = {}) {
+  const g = [];
+  const n = 16;
+  g.push(`<g transform="translate(${cx} ${cy})" opacity="${opts.op ?? 1}">`);
+  // outer scalloped ring
+  let d = '';
+  for (let i = 0; i < 32; i++) {
+    const a0 = (i / 32) * 2 * Math.PI, a1 = ((i + 1) / 32) * 2 * Math.PI;
+    const x0 = Math.sin(a0) * R, y0 = -Math.cos(a0) * R, x1 = Math.sin(a1) * R, y1 = -Math.cos(a1) * R;
+    d += (i ? '' : `M${x0} ${y0}`) + ` A ${R*0.1} ${R*0.1} 0 0 1 ${x1} ${y1}`;
+  }
+  g.push(`<path d="${d}Z" fill="none" stroke="#c9a24e" stroke-width="${R*0.018}"/>`);
+  g.push(`<circle r="${R*0.92}" fill="none" stroke="#1f6b5c" stroke-width="${R*0.012}"/>`);
+  g.push(`<circle r="${R*0.88}" fill="none" stroke="#c9a24e" stroke-width="${R*0.006}" stroke-dasharray="${R*0.02} ${R*0.02}"/>`);
+  // large teal petals with gold outline
+  for (let i = 0; i < n / 2; i++) {
+    g.push(`<path transform="rotate(${i * 45})" d="${petal(R*0.28, R*0.58, R*0.17)}" fill="rgba(31,107,92,.16)" stroke="#1f6b5c" stroke-width="${R*0.012}"/>`);
+    g.push(`<path transform="rotate(${i * 45})" d="${petal(R*0.34, R*0.38, R*0.08)}" fill="url(#g)" opacity=".9"/>`);
+  }
+  // small gold petals between
+  for (let i = 0; i < n / 2; i++) {
+    g.push(`<path transform="rotate(${i * 45 + 22.5})" d="${petal(R*0.3, R*0.42, R*0.11)}" fill="none" stroke="#c9a24e" stroke-width="${R*0.012}"/>`);
+    g.push(`<path transform="rotate(${i * 45 + 22.5})" d="${curl(R*0.62, R*0.16)}" fill="none" stroke="#1f6b5c" stroke-width="${R*0.01}"/>`);
+    g.push(`<path transform="rotate(${i * 45 + 22.5}) scale(-1 1)" d="${curl(R*0.62, R*0.16)}" fill="none" stroke="#1f6b5c" stroke-width="${R*0.01}"/>`);
+  }
+  // 8-point star core
+  const s = R * 0.24;
+  g.push(`<rect x="${-s/2}" y="${-s/2}" width="${s}" height="${s}" fill="url(#g)"/>`);
+  g.push(`<rect x="${-s/2}" y="${-s/2}" width="${s}" height="${s}" fill="url(#g)" transform="rotate(45)"/>`);
+  g.push(`<circle r="${s*0.32}" fill="#1f6b5c"/><circle r="${s*0.14}" fill="#f3dc9a"/>`);
+  g.push('</g>');
+  return g.join('');
+}
+
+// ---------- ornamental border band (repeating islimi motif) ----------
+function band(x, y, w, h) {
+  const out = [];
+  out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#c9a24e" stroke-width="3"/>`);
+  out.push(`<rect x="${x+14}" y="${y+14}" width="${w-28}" height="${h-28}" fill="none" stroke="#c9a24e" stroke-width="1.2"/>`);
+  // small diamonds along the band
+  const step = 46;
+  const dia = (cx, cy, k) => `<rect x="${cx-4.5}" y="${cy-4.5}" width="9" height="9" transform="rotate(45 ${cx} ${cy})" fill="${k%2?'#1f6b5c':'#c9a24e'}"/>`;
+  for (let i = x + 50, k = 0; i < x + w - 40; i += step, k++) { out.push(dia(i, y + 7, k)); out.push(dia(i, y + h - 7, k)); }
+  for (let j = y + 50, k = 0; j < y + h - 40; j += step, k++) { out.push(dia(x + 7, j, k)); out.push(dia(x + w - 7, j, k)); }
+  return out.join('');
+}
+
+// ---------- corner arabesque (quarter ornament) ----------
+function cornerOrn(x, y, sx, sy) {
+  const p = [];
+  p.push(`<g transform="translate(${x} ${y}) scale(${sx} ${sy})" fill="none" stroke-linecap="round">`);
+  p.push(`<path d="M0 170 C 0 80, 80 0, 170 0" stroke="#c9a24e" stroke-width="3"/>`);
+  p.push(`<path d="M20 170 C 20 95, 95 20, 170 20" stroke="#1f6b5c" stroke-width="1.6"/>`);
+  p.push(`<path d="M40 40 C 70 10, 110 20, 100 55 C 92 80, 60 70, 70 52" stroke="#c9a24e" stroke-width="2.2"/>`);
+  p.push(`<path d="M40 40 C 10 70, 20 110, 55 100 C 80 92, 70 60, 52 70" stroke="#c9a24e" stroke-width="2.2"/>`);
+  p.push(`<path d="${petal(0, 46, 14)}" transform="translate(40 40) rotate(-45) translate(0 0) rotate(180)" fill="url(#g)" stroke="none"/>`);
+  p.push(`<circle cx="40" cy="40" r="7" fill="#1f6b5c"/>`);
+  p.push('</g>');
+  return p.join('');
+}
+
+// ---------- fir branch ----------
+function branch(x, y, len, ang, scale = 1, depth = 0) {
+  const out = [];
+  const rad = ang * Math.PI / 180;
+  const ex = x + Math.cos(rad) * len, ey = y + Math.sin(rad) * len;
+  out.push(`<path d="M${x} ${y} L${ex} ${ey}" stroke="#4b3a24" stroke-width="${3*scale}" stroke-linecap="round"/>`);
+  const greens = ['#1d5446', '#24604f', '#2d6f5c', '#174a3d', '#3a7d69'];
+  for (let t = 0.02; t < 1; t += 0.012 / scale) {
+    const px = x + (ex - x) * t, py = y + (ey - y) * t;
+    const nl = (34 * (1 - t * 0.55)) * scale * (0.85 + rnd() * 0.3);
+    for (const side of [-1, 1]) {
+      const a = rad + side * (0.75 + rnd() * 0.25) * 1 ;
+      const a2 = a + (rnd() - 0.5) * 0.2 + side * 0.05;
+      const nx = px + Math.cos(a2) * nl, ny = py + Math.sin(a2) * nl;
+      const c = greens[Math.floor(rnd() * greens.length)];
+      out.push(`<path d="M${px.toFixed(1)} ${py.toFixed(1)} L${nx.toFixed(1)} ${ny.toFixed(1)}" stroke="${c}" stroke-width="${(2.4*scale).toFixed(2)}" stroke-linecap="round"/>`);
+      if (rnd() < 0.18) out.push(`<path d="M${(px+(nx-px)*0.6).toFixed(1)} ${(py+(ny-py)*0.6).toFixed(1)} L${nx.toFixed(1)} ${ny.toFixed(1)}" stroke="#eef6f2" stroke-width="${(2*scale).toFixed(2)}" stroke-linecap="round" opacity=".85"/>`);
+    }
+  }
+  if (depth < 1) {
+    for (const t of [0.3, 0.55]) {
+      const px = x + (ex - x) * t, py = y + (ey - y) * t;
+      out.push(branch(px, py, len * 0.42, ang - 38, scale * 0.75, depth + 1));
+      out.push(branch(px, py, len * 0.38, ang + 38, scale * 0.75, depth + 1));
+    }
+  }
+  return out.join('');
+}
+
+function bauble(x, top, y, r, fill = 'url(#ball)') {
+  return `<line x1="${x}" y1="${top}" x2="${x}" y2="${y - r}" stroke="#b38a3a" stroke-width="2"/>
+    <rect x="${x - r*0.22}" y="${y - r - r*0.22}" width="${r*0.44}" height="${r*0.28}" rx="3" fill="#8f6a24"/>
+    <circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>
+    <path d="M${x - r*0.92} ${y + r*0.1} Q ${x} ${y + r*0.45} ${x + r*0.92} ${y + r*0.1}" fill="none" stroke="#f3dc9a" stroke-width="${r*0.06}" opacity=".7"/>
+    <ellipse cx="${x - r*0.35}" cy="${y - r*0.4}" rx="${r*0.18}" ry="${r*0.1}" fill="#fff" opacity=".7" transform="rotate(-35 ${x - r*0.35} ${y - r*0.4})"/>`;
+}
+
+function snowflake(x, y, s, op) {
+  let d = '';
+  for (let i = 0; i < 6; i++) {
+    const a = i * Math.PI / 3, c = Math.cos(a), si = Math.sin(a);
+    d += `M${x} ${y} L${x + si*s} ${y - c*s} `;
+    const bx = x + si*s*0.6, by = y - c*s*0.6;
+    for (const k of [-1, 1]) { const a2 = a + k * 0.6; d += `M${bx} ${by} L${bx + Math.sin(a2)*s*0.3} ${by - Math.cos(a2)*s*0.3} `; }
+  }
+  return `<path d="${d}" stroke="#c9a24e" stroke-width="${s*0.08}" stroke-linecap="round" fill="none" opacity="${op}"/>`;
+}
+function sparkle(x, y, r) {
+  return `<circle cx="${x}" cy="${y}" r="${r*3}" fill="url(#spark)"/>
+   <path d="M${x} ${y-r*2.6} L${x+r*0.35} ${y-r*0.35} L${x+r*2.6} ${y} L${x+r*0.35} ${y+r*0.35} L${x} ${y+r*2.6} L${x-r*0.35} ${y+r*0.35} L${x-r*2.6} ${y} L${x-r*0.35} ${y-r*0.35}Z" fill="#fff8dc"/>`;
+}
+
+// ===== background layer =====
+let B = '';
+B += `<rect width="1480" height="2100" fill="url(#girih)" opacity=".10"/>`;
+// big medallions behind (watermark) + side half-medallions like the original
+B += medallion(740, 1060, 470, { op: .07 });
+B += medallion(0, 1150, 200, { op: .95 });
+B += medallion(1480, 1150, 200, { op: .95 });
+B += medallion(0, 0, 300, { op: .9 });
+B += medallion(1480, 2100, 200, { op: .9 });
+// frame
+B += band(70, 70, 1340, 1960);
+B += cornerOrn(1396, 84, -1, 1) + cornerOrn(84, 2016, 1, -1);
+// snowflakes
+const flakes = [[250,420,22,.45],[1190,600,20,.4],[230,1500,22,.35],[1260,1420,28,.4],[420,300,14,.35],[1080,1760,16,.3],[180,820,16,.3],[1310,860,14,.3]];
+flakes.forEach(f => B += snowflake(...f));
+bg.innerHTML += B;
+
+// ===== foreground layer =====
+let F = '';
+// fir branches: top-right, bottom-left, bottom-right (as in the original layout)
+F += branch(1560, -40, 520, 140, 1.1);
+F += branch(1540, 160, 380, 168, 0.9);
+F += branch(-80, 2200, 400, -42, 0.95);
+F += branch(-60, 2040, 260, -14, 0.75);
+F += branch(1560, 2200, 360, -140, 0.9);
+// baubles
+F += bauble(1210, 0, 330, 52) + bauble(1320, 0, 210, 34, 'url(#ballT)');
+F += bauble(1100, 0, 150, 26);
+F += `<circle cx="150" cy="2010" r="46" fill="url(#ball)"/><ellipse cx="134" cy="1990" rx="10" ry="6" fill="#fff" opacity=".7" transform="rotate(-35 134 1990)"/>`;
+F += `<circle cx="235" cy="2060" r="28" fill="url(#ballT)"/>`;
+F += `<circle cx="1370" cy="2040" r="36" fill="url(#ball)"/>`;
+// sparkles
+[[380,170,7],[160,1180,6],[1330,1250,7],[640,1990,5],[260,680,5]].forEach(s => F += sparkle(...s));
+fg.innerHTML = `<defs>${defs.match(/<linearGradient[\s\S]*?<\/radialGradient>\s*<radialGradient id="ballT"[\s\S]*?<\/radialGradient>\s*<radialGradient id="spark"[\s\S]*?<\/radialGradient>/)[0]}</defs>` + F;
+
+// program bullets
+document.querySelectorAll('#prog li').forEach(li => li.insertAdjacentHTML('afterbegin',
+  '<svg viewBox="0 0 10 10"><rect x="2" y="2" width="6" height="6" transform="rotate(45 5 5)" fill="#c9a24e"/><circle cx="5" cy="5" r="1.2" fill="#1f6b5c"/></svg>'));
+</script>
+</body>
+</html>
