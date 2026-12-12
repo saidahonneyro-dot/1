@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 1140 300">
+  <defs>
+    <linearGradient id="og" x1="0" y1="0" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7e3a3"/><stop offset=".3" stop-color="#d9b866"/>
+      <stop offset=".55" stop-color="#b8913f"/><stop offset=".8" stop-color="#cfae62"/><stop offset="1" stop-color="#9c7630"/>
+    </linearGradient>
+    <clipPath id="oc"><rect x="-20" y="7" width="1200" height="255"/></clipPath>
+    <filter id="osh" x="-5%" y="-10%" width="110%" height="130%"><feGaussianBlur stdDeviation="4"/></filter>
+    <g id="oletters" fill="none" stroke-linejoin="miter" stroke-miterlimit="10">
+      <circle cx="140" cy="134.5" r="108" stroke-width="39"/>
+      <g clip-path="url(#oc)" stroke-width="39">
+        <path d="M342 -10 V280"/>
+        <path d="M323 29.5 H452 A57 57 0 0 1 452 143.5 H323"/>
+        <path d="M418 143.5 L545 300"/>
+        <path d="M622.5 -10 V280"/>
+        <path d="M603 29.5 H700 A105 105 0 0 1 700 239.5 H603"/>
+        <path d="M876 290 L982 -20 L1088 290"/>
+        <path d="M990 196 H1050" stroke-width="36"/><path d="M1000 178 V214" stroke-width="20"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#oletters" stroke="#5a3f12" opacity=".45" transform="translate(4 7)" filter="url(#osh)"/>
+  <use href="#oletters" stroke="#7d5a1c" transform="translate(1.5 3)"/>
+  <use href="#oletters" stroke="url(#og)"/>
+</svg>

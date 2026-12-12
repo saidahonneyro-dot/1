@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ORDA — Новогодняя ночь (свиток с колпаком, A5)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .page { width:148mm; height:210mm; position:relative; overflow:hidden; font-family:'Montserrat',sans-serif; color:#3a2410; }
+  /* photo: 736x1097 px scaled to 148 mm wide (0.2011 mm/px), shifted up 5 mm */
+  .bg { position:absolute; left:0; top:-5mm; width:148mm; height:220.6mm; }
+  .abs { position:absolute; }
+  .logo { left:24mm; top:33.5mm; width:46mm; filter: drop-shadow(0 .35mm .25mm rgba(60,35,5,.55)); }
+  .veil { left:20mm; top:50mm; width:98mm; height:116mm;
+    background: radial-gradient(closest-side, rgba(255,248,232,.6), rgba(255,248,232,.3) 70%, rgba(255,248,232,0)); }
+  .full { left:24mm; width:90mm; text-align:center; }
+  .title { top:55mm; left:23mm; width:66mm; text-align:center; font-family:'Cormorant Garamond',serif; font-weight:700; color:#8e1616; font-size:27pt; line-height:.98; }
+  .sub { top:77mm; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:13.5pt; letter-spacing:3pt; padding-left:3pt; text-transform:uppercase; color:#4a2c0c; }
+  .rule { top:84.3mm; display:flex; justify-content:center; }
+  .lead { top:89mm; font-size:8pt; line-height:1.5; font-weight:500; color:#3a2410; }
+  .date { top:104.5mm; left:36mm; width:66mm; height:14.5mm; border:.45mm solid #8a5f1e; outline:.2mm solid #8a5f1e; outline-offset:.9mm;
+    background:rgba(255,249,236,.6); display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .date .d { font-family:'Cormorant Garamond',serif; font-weight:700; font-size:16pt; line-height:1; color:#8e1616; letter-spacing:.5pt; font-variant-numeric:lining-nums; }
+  .date .t { font-size:7.4pt; font-weight:700; letter-spacing:2pt; padding-left:2pt; text-transform:uppercase; margin-top:1.1mm; color:#3a2410; }
+  .prog-h { top:122.5mm; font-family:'Marck Script',cursive; font-size:17pt; color:#8e1616; line-height:1; }
+  .prog { top:130mm; list-style:none; font-size:7.9pt; font-weight:500; line-height:1.55; color:#3a2410; }
+  .prog li::before { content:"✦"; color:#a0701f; margin-right:1.5mm; font-size:6pt; position:relative; top:-.3mm; }
+  .dress { top:156.5mm; font-size:6.6pt; letter-spacing:1.6pt; text-transform:uppercase; font-weight:600; color:#5a3a12; }
+  .dress b { color:#8e1616; }
+  .contacts { top:174mm; left:24mm; width:86mm; text-align:center; color:#3a2410; }
+  .contacts .addr { font-size:6.6pt; font-weight:600; line-height:1.35; }
+  .contacts .tel { font-size:10pt; font-weight:700; letter-spacing:.5pt; margin-top:.6mm; color:#6e1010; }
+  .table { left:114mm; top:188mm; width:24mm; height:16mm; background:#fbf3df; border:.4mm solid #8a5f1e; border-radius:1.2mm;
+    box-shadow:0 .6mm 1.6mm rgba(0,0,0,.35); padding:1.6mm 2.2mm 2.4mm; display:flex; flex-direction:column; justify-content:space-between; }
+  .table span { font-size:6.6pt; font-weight:700; letter-spacing:1.3pt; text-transform:uppercase; color:#5a3a12; }
+  .table i { border-bottom:.25mm solid #5a3a12; }
+</style>
+</head>
+<body>
+<div class="page">
+  <img class="bg" src="assets/scroll-santa.jpg" alt="">
+  <img class="abs logo" src="assets/orda-logo.svg" alt="ORDA">
+  <div class="abs veil"></div>
+  <h1 class="abs title">«Новогодняя<br>ночь»</h1>
+  <div class="abs full sub">в ресторане ORDA</div>
+  <div class="abs full rule"><svg width="110" height="10" viewBox="0 0 120 10"><path d="M0 5 H50 M70 5 H120" stroke="#8a5f1e" stroke-width=".8"/><path d="M60 0 L65 5 L60 10 L55 5Z" fill="#8a5f1e"/></svg></div>
+  <p class="abs full lead">Приглашаем вас встретить самый волшебный праздник года вместе с нами! Вас ждёт незабываемая ночь, полная чудес, вкусов и веселья.</p>
+  <div class="abs date"><div class="d">31 ДЕКАБРЯ 2026 ГОДА</div><div class="t">Начало в 21:00</div></div>
+  <div class="abs full prog-h">В программе вечера:</div>
+  <ul class="abs full prog">
+    <li>Зажигательное шоу и ведущий</li>
+    <li>Живая музыка &amp; DJ</li>
+    <li>Увлекательные конкурсы и подарки</li>
+    <li>Праздничный Welcome Drink</li>
+    <li>Грандиозный фейерверк</li>
+  </ul>
+  <div class="abs full dress">Дресс-код: <b>праздничный</b></div>
+  <div class="abs contacts">
+    <div class="addr">г. Наманган, Парк Афсоналар водийси, ресторан ORDA</div>
+    <div class="tel">Тел.: +998 90 403 09 90</div>
+  </div>
+  <div class="abs table"><span>Стол №</span><i></i></div>
+</div>
+</body>
+</html>
